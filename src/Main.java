@@ -26,33 +26,33 @@ public class Main {
                         "Elma: " + elmaFiyat + " TL\n" +
                         "Domates: " + domatesFiyat + " TL\n" +
                         "Muz: " + muzFiyat + " TL\n" +
-                        "Patlican: " + patlicanFiyat + " TL"
+                        "Patlıcan: " + patlicanFiyat + " TL"
         );
 
         while (kontrolEdiliyor) {
-            System.out.print("\nArmut kac kilo: ");
+            System.out.print("\nArmut kaç kilo: ");
             armutKg = inp.nextDouble();
 
-            System.out.print("Elma kac kilo: ");
+            System.out.print("Elma kaç kilo: ");
             elmaKg = inp.nextDouble();
 
-            System.out.print("Domates kac kilo: ");
+            System.out.print("Domates kaç kilo: ");
             domatesKg = inp.nextDouble();
 
-            System.out.print("Muz kac kilo: ");
+            System.out.print("Muz kaç kilo: ");
             muzKg = inp.nextDouble();
 
-            System.out.print("Patlican kac kilo: ");
+            System.out.print("Patlıcan kaç kilo: ");
             patlicanKg = inp.nextDouble();
 
-            System.out.println("\nAldiginiz urunler:");
+            System.out.println("\nAldığınız ürünler:");
             System.out.println("Armut: " + armutKg + " kg");
             System.out.println("Elma: " + elmaKg + " kg");
             System.out.println("Domates: " + domatesKg + " kg");
             System.out.println("Muz: " + muzKg + " kg");
-            System.out.println("Patlican: " + patlicanKg + " kg");
+            System.out.println("Patlıcan: " + patlicanKg + " kg");
 
-            System.out.print("Bilgiler dogru mu (d/y): ");
+            System.out.print("Bilgiler doğru mu (d/y): ");
             kontrol = inp.next();
 
             if (kontrol.equalsIgnoreCase("d")) {
@@ -65,11 +65,8 @@ public class Main {
                 System.out.println("Toplam Tutar: " + toplamTutar + " TL");
                 kontrolEdiliyor = false;
 
-            } else if (kontrol.equalsIgnoreCase("y")) {
-                System.out.println("Urunleri tekrar giriniz.");
-
-            } else {
-                System.out.println("Hatali secim!");
+            } else if (kontrol.equalsIgnoreCase("y")) {System.out.println("Ürünleri tekrar giriniz.");
+            } else {System.out.println("Hatalı seçim!");
             }
         }
     }

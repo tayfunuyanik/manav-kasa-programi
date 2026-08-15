@@ -1,4 +1,4 @@
-# Manav Kasa Programi
+# Manav Kasa Programı
 
 Java ile kullanıcıdan ürünlerin kilogram bilgilerini alarak toplam tutarı hesaplayan konsol uygulaması.
 
